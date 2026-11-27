@@ -1,0 +1,39 @@
+1
+00:00:03,212 --> 00:00:06,490
+Holiday cold rooms and boilers run flat out, and
+
+2
+00:00:06,490 --> 00:00:10,382
+calendar maintenance misses the units closest to failing.
+
+3
+00:00:11,381 --> 00:00:14,490
+Gauge Wall mounts every active machine as a
+
+4
+00:00:14,490 --> 00:00:18,321
+brass Bourdon dial on a riveted boiler-room bulkhead.
+
+5
+00:00:19,129 --> 00:00:24,523
+Each needle sweeps to the machine’s 14-day Weibull failure probability, entering
+
+6
+00:00:24,523 --> 00:00:28,029
+amber at 15 percent and pulsing red past 20 percent.
+
+7
+00:00:28,831 --> 00:00:34,751
+Probability paper shows the Johnson-ranked Weibull line and R-squared for every machine class.
+
+8
+00:00:35,561 --> 00:00:39,067
+On the Ladder, a replace order cannot be closed without either
+
+9
+00:00:39,067 --> 00:00:43,421
+installing a replacement unit or recording a 20-character extension decision.
+
+10
+00:00:44,221 --> 00:00:50,571
+Gauge Wall scores machines, never operators — putting maintenance where the odds are.
